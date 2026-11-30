@@ -1,0 +1,61 @@
+sites:
+  - slug: mi-blog
+    name: Mi Blog · CMS Studio
+    type: propia
+    timezone: America/Mexico_City
+    retention_events_days: 90
+    retention_aggregates_months: 25
+    tags:
+      - blog
+      - cms-studio
+    domains:
+      - host: localhost:4004
+        type: temporal
+        environment: local
+        canonical: true
+      - host: 127.0.0.1:4004
+        type: temporal
+        environment: local
+        canonical: false
+      - host: localhost:8000
+        type: temporal
+        environment: local
+        canonical: false
+    channels:
+      - type: beacon
+        origin_mode: exact
+        origins:
+          - http://localhost:4004
+          - http://127.0.0.1:4004
+          - http://localhost:4000
+          - http://localhost:8000
+          - http://127.0.0.1:8000
+        environments:
+          - local
+        key_ref: env:DEV_BEACON_KEY
+  - slug: demo
+    name: Demo local
+    type: laboratorio
+    timezone: UTC
+    retention_events_days: 90
+    retention_aggregates_months: 25
+    tags:
+      - demo
+    domains:
+      - host: localhost:8000
+        type: temporal
+        environment: local
+        canonical: true
+      - host: 127.0.0.1:8000
+        type: temporal
+        environment: local
+        canonical: false
+    channels:
+      - type: beacon
+        origin_mode: exact
+        origins:
+          - http://localhost:8000
+          - http://127.0.0.1:8000
+        environments:
+          - local
+        key_ref: literal:pk_live_demo_00000000000000000000000000000002

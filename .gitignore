@@ -1,0 +1,17 @@
+node_modules/
+.venv/
+__pycache__/
+.env
+*.db
+*.db-shm
+*.db-wal
+services/cms-api/data/auth-secret
+services/cms-api/uploads/
+external-apis/static-sites-generator/data/
+external-apis/static-sites-generator/dist/
+external-apis/static-sites-generator/sources/
+services/cms-api/data/compiled/
+generated-site/
+.pytest_cache/
+*.pyc
+.DS_Store

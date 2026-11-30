@@ -1,0 +1,17 @@
+{
+  "name": "cms-studio-distributed",
+  "version": "2.0.0",
+  "description": "CMS Studio integrado con static-sites-generator (FastAPI :8001) y metrics-navigation (FastAPI + GraphQL :8000).",
+  "scripts": {
+    "start": "node start-all.js",
+    "test": "node --test \"services/cms-api/tests/*.test.js\"",
+    "cms-api": "node services/cms-api/server.js",
+    "visitor": "node services/visitor-site/server.js",
+    "admin": "node services/admin-ui/server.js",
+    "generator": "cd external-apis/static-sites-generator && ..\\..\\.venv\\Scripts\\python.exe -m uvicorn src.main:app --host 0.0.0.0 --port 8001",
+    "metrics-api": "cd external-apis/metrics-navigation && ..\\..\\.venv\\Scripts\\python.exe -m uvicorn app.main:app --host 0.0.0.0 --port 8000"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

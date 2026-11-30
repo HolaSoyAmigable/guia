@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CMS Studio · Panel de Administración</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/glass.css" />
+</head>
+<body>
+  <div id="app"></div>
+  <div id="toast-root" class="toast-root"></div>
+  <div id="modal-root"></div>
+  <div id="rt-link-pop" class="rt-link-pop" hidden>
+    <label for="rt-link-input">Enlace</label>
+    <input id="rt-link-input" type="url" placeholder="https://..." autocomplete="off" />
+    <div class="rt-link-actions">
+      <button type="button" class="btn btn-outline btn-sm" data-pop="cancel">Cancelar</button>
+      <button type="button" class="btn btn-primary btn-sm" data-pop="apply">Aplicar</button>
+    </div>
+  </div>
+  <script src="/config.js"></script>
+  <script src="/image-utils.js"></script>
+  <script src="/editor.js"></script>
+  <script src="/portfolio-views.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
